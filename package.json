@@ -8,6 +8,7 @@
     "dev": "node scripts/dev-all.mjs",
     "server": "npm --prefix server start",
     "server:dev": "npm --prefix server run dev",
+    "setup:local": "powershell -ExecutionPolicy Bypass -File ./scripts/setup-local.ps1",
     "build": "vite build",
     "preview": "vite preview"
   },

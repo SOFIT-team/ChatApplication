@@ -1,64 +1,53 @@
-# =========================
-# Node.js (Backend)
-# =========================
+# Dependencies
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+server/node_modules/
 
-# Environment variables
-.env
-.env.*
-server/.env
+# Environment files (never commit secrets)
 
-# Logs
-logs/
-*.log
-
-# Runtime data
-pids/
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage
-coverage/
 
 # Build output
 dist/
 build/
+server/dist/
+server/build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dev-all.stdout.log
+dev-all.stderr.log
+
+# Runtime / local generated data
+server/uploads/
+server/*.db
+server/*.db-*
+
+# Coverage
+coverage/
+server/coverage/
 
 # Cache
 .cache/
 .parcel-cache/
+.vite/
+server/.cache/
 
-# =========================
-# React (Frontend)
-# =========================
-
-
-server/node_modules/
-server/build/
-server/dist/
-
-
-
-# =========================
-# OS & Editor files
-# =========================
+# OS / Editor
 .DS_Store
 Thumbs.db
-
 .vscode/
 .idea/
 
-# =========================
-# TypeScript (if using)
-# =========================
+# Tooling
 *.tsbuildinfo
-
-# =========================
-# Misc
-# =========================
 .eslintcache
+*.pid
+*.pid.lock
+*.seed
+
+# Deployment local state
+.vercel/
